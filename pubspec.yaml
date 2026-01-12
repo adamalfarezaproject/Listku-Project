@@ -1,0 +1,79 @@
+name: flutterprojek
+# Nama project Flutter
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: ^3.9.2
+  
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.3.2
+  # Menyimpan data kecil secara lokal
+  # Digunakan untuk: login, profil, toggle notifikasi, dll
+
+  curved_labeled_navigation_bar: ^2.0.6
+  # Bottom navigation bar 
+
+  fl_chart: ^0.66.0
+  # Library chart / grafik
+  # Untuk statistik (progress tugas)
+
+  intl: ^0.19.0
+  # Format tanggal & waktu
+  # Untuk deadline, kalender, dsb
+
+  table_calendar: ^3.0.9
+  # Widget kalender
+  # Digunakan di CalendarScreen
+
+  image_picker: ^1.0.7
+  # Mengambil gambar dari galeri / kamera
+
+  path_provider: ^2.1.2
+  # Mengakses direktori penyimpanan device
+  # Dipakai untuk menyimpan file (gambar, data lokal)
+
+  flutter_local_notifications: ^17.0.0
+  # Menampilkan notifikasi lokal
+
+  timezone: ^0.9.2
+  # Mengatur zona waktu notifikasi
+
+  url_launcher: ^6.2.5
+  #URL WA
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+    # Dependency untuk testing aplikasi
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+  # Membuat icon aplikasi otomatis untuk Android & iOS
+
+flutter_launcher_icons:
+  android: true
+  # Aktifkan icon launcher Android
+  ios: true
+  # Aktifkan icon launcher iOS
+  image_path: assets/images/app_icon.png
+  # Gambar icon aplikasi yang digunakan
+
+flutter:
+  uses-material-design: true
+  # Mengaktifkan Material Design (WAJIB untuk Flutter)
+  assets:
+    - assets/images/
+    # Folder asset gambar (logo, ilustrasi, empty state, dll)
+  fonts:
+    - family: Poppins
+      # Nama font custom yang digunakan di aplikasi
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+          # Font Poppins regular
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+          # Font Poppins semi-bold (tebal)
